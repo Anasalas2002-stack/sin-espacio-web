@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Caveat:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
 /* Layout: una sola columna editorial en blanco y negro; el guion bajo del logo une cada etiqueta de sección. */
 :root{
@@ -503,54 +503,56 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
 .bb-track img:hover{transform:translateY(-4px) scale(1.04)}
 @keyframes bbMarq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.bb-track,.bw-view.still img{animation:none}.bb-strip{overflow-x:auto}.bbook{transform:none}}
-/* hecho a mano: preguntas raras y ficha de personaje */
+/* preguntas raras y ficha: identidad sin_espacio (blanco y negro, Instrument Serif + Space Grotesk + Space Mono) */
 .raras{padding-block:clamp(56px,8vw,104px) 0}
-.rr-head{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:760px;position:relative}
+.rr-head{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:780px}
 .rr-head h2{margin:6px 0 0;font-size:clamp(32px,4.6vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.02}
 .rr-head h2 em{font-family:var(--serif);font-weight:400}
 .rr-head p{margin:6px 0 0;color:var(--mute);max-width:56ch}
-.rr-hand{font-family:'Caveat',cursive;font-size:26px;transform:rotate(-3deg);justify-self:end;margin-top:4px}
-.rr-notes{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.rq{perspective:900px;transform:rotate(var(--r));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.rq:hover{transform:rotate(0) translateY(-6px) scale(1.03);z-index:2}
-.rq-in{all:unset;box-sizing:border-box;display:block;width:100%;aspect-ratio:1;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.rq-in:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+.rr-hand{font-family:var(--mono);font-size:12px;letter-spacing:.06em;margin-top:6px}
+.rr-hand::after{content:"_";animation:blink 1.1s steps(1) infinite}
+.rr-notes{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.rq{border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);perspective:1000px;min-width:0}
+.rq-in{all:unset;box-sizing:border-box;display:block;width:100%;aspect-ratio:1/1.05;cursor:pointer;position:relative;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.rq-in:focus-visible{outline:2px solid var(--ink);outline-offset:-6px}
 .rq-in[aria-expanded="true"]{transform:rotateY(180deg)}
-.rq-f,.rq-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:20px 18px;display:flex;flex-direction:column;box-shadow:0 14px 24px -16px rgba(0,0,0,.45),0 1px 2px rgba(0,0,0,.08)}
-.rq-f{background:#f6e27a;color:#1d1a10;justify-content:space-between}
-.rq:nth-child(3n+2) .rq-f{background:#f4c7b8}
-.rq:nth-child(3n) .rq-f{background:#cfe3c4}
-.rq:nth-child(4n) .rq-f{background:#c9dbef}
-.rq-f::before{content:"";position:absolute;top:-9px;left:50%;width:62px;height:18px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,255,255,.55);box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.rq-f small{font-family:'Caveat',cursive;font-size:22px;line-height:1}
-.rq-f b{font-family:'Caveat',cursive;font-weight:700;font-size:clamp(30px,3vw,40px);line-height:.95}
-.rq-f i{font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.08em;opacity:.6;align-self:flex-end}
-.rq-b{background:#1a1a18;color:#f4f4f0;transform:rotateY(180deg);justify-content:center;font-family:'Caveat',cursive;font-size:clamp(21px,1.9vw,25px);line-height:1.15}
+.rq-f,.rq-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:20px 20px 18px;display:flex;flex-direction:column}
+.rq-f{background:var(--bg);color:var(--ink);justify-content:space-between;transition:background .3s,color .3s;
+  background-image:radial-gradient(var(--line) 1px,transparent 1.2px);background-size:14px 14px}
+.rq-in:hover .rq-f{background-color:var(--ink);color:var(--bg);background-image:none}
+.rq-f small{font-family:var(--mono);font-size:11px;letter-spacing:.06em;display:flex;justify-content:space-between;gap:8px}
+.rq-f small::before{content:attr(data-n);font-weight:700}
+.rq-f b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(30px,3.1vw,44px);line-height:1;letter-spacing:-.01em}
+.rq-f b::before{content:"¿Cómo lo resolvería ";display:block;font-family:var(--sans);font-style:normal;font-weight:700;font-size:15px;letter-spacing:-.01em;margin-bottom:8px}
+.rq-f i{font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.06em;align-self:flex-end;opacity:.7}
+.rq-b{background:var(--ink);color:var(--bg);transform:rotateY(180deg);justify-content:space-between}
+.rq-b::before{content:"_así";font-family:var(--mono);font-size:11px;letter-spacing:.06em;opacity:.7}
+.rq-b span{font-family:var(--sans);font-size:clamp(16px,1.35vw,18px);line-height:1.35}
 .raras .rq{opacity:0;animation:rqIn .6s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(.2s + var(--d))}
-@keyframes rqIn{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+@keyframes rqIn{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
 .perfil{margin-top:clamp(48px,7vw,88px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .pf-txt h3{margin:8px 0 14px;font-size:clamp(28px,3.4vw,44px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
 .pf-txt h3 em{font-family:var(--serif);font-weight:400}
 .pf-txt p{margin:0 0 12px;color:var(--mute)}
-.pf-ask{font-family:'Caveat',cursive;font-size:25px;color:var(--ink)!important;transform:rotate(-1.5deg);transform-origin:left}
+.pf-ask{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--ink)!important}
 .pf-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
 .pf-t{font:inherit;font-family:var(--mono);font-size:12px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
 .pf-t.on,.pf-t:hover{background:var(--ink);color:var(--bg)}
 .pf-cta{color:var(--ink);background:transparent}
 .pf-cta:hover{background:var(--ink);color:var(--bg)}
-.pf-card{position:relative;margin:0;background:#fbf8f1;color:#1d1a10;padding:30px 28px 26px;transform:rotate(1.6deg);box-shadow:0 30px 50px -28px rgba(0,0,0,.5),0 2px 6px rgba(0,0,0,.08);
-  background-image:repeating-linear-gradient(transparent 0 33px,rgba(70,110,170,.16) 33px 34px);background-position:0 70px}
-.pf-tape{position:absolute;top:-12px;left:28px;width:90px;height:24px;background:rgba(240,215,120,.75);transform:rotate(-6deg)}
-.pf-card figcaption{display:flex;flex-direction:column;gap:2px;margin-bottom:14px}
-.pf-card figcaption .mono{font-family:var(--mono);font-size:11px;letter-spacing:.14em;opacity:.6}
-.pf-who{font-family:'Caveat',cursive;font-size:38px;line-height:1;font-weight:700}
-.pf-card dl{margin:0;display:grid;gap:10px}
-.pf-r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:baseline;border-bottom:1px dashed rgba(0,0,0,.18);padding-bottom:6px}
-.pf-r dt{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
-.pf-r dd{margin:0;font-family:'Caveat',cursive;font-size:25px;line-height:1.1;color:#21409a;min-height:1.1em}
-.pf-doodle{position:absolute;right:22px;top:18px;font-size:34px;color:#d2553a;transform:rotate(12deg)}
-@media (max-width:860px){.rr-notes{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.perfil{grid-template-columns:minmax(0,1fr)}.rr-hand{justify-self:start}}
-@media (max-width:600px){.cs .shots.two{grid-template-columns:minmax(0,1fr)}.pf-r{grid-template-columns:minmax(0,1fr);gap:0}.pf-card{padding:26px 18px 20px}.rq-f b{font-size:30px}.rq-b{font-size:18px;padding:14px 12px}.rq-f{padding:16px 14px}}
+.pf-card{position:relative;margin:0;background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);padding:0;box-shadow:10px 10px 0 var(--ink)}
+.pf-card figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:16px 22px;background:var(--ink);color:var(--bg)}
+.pf-card figcaption .mono{font-family:var(--mono);font-size:11px;letter-spacing:.12em}
+.pf-who{font-family:var(--serif);font-style:italic;font-weight:400;font-size:30px;line-height:1}
+.pf-card dl{margin:0;display:grid;padding:8px 22px 18px;background-image:radial-gradient(var(--line) 1px,transparent 1.2px);background-size:14px 14px}
+.pf-r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding:11px 0}
+.pf-r:last-child{border-bottom:0}
+.pf-r dt{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pf-r dd{margin:0;font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.15;min-height:1.15em}
+.pf-r dd.typing::after{content:"_";font-family:var(--sans);font-style:normal;font-weight:700;animation:blink .8s steps(1) infinite}
+.pf-tape,.pf-doodle{display:none}
+@media (max-width:860px){.rr-notes{grid-template-columns:repeat(2,minmax(0,1fr))}.perfil{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.cs .shots.two{grid-template-columns:minmax(0,1fr)}.pf-r{grid-template-columns:minmax(0,1fr);gap:2px}.pf-card{box-shadow:6px 6px 0 var(--ink)}.pf-card dl{padding:6px 16px 14px}.pf-card figcaption{padding:14px 16px}.rq-f,.rq-b{padding:14px 13px}.rq-f b{font-size:27px}.rq-f b::before{font-size:13px}.rq-b span{font-size:14.5px}.rq-in{aspect-ratio:1/1.25}}
 @media (prefers-reduced-motion:reduce){.raras .rq{opacity:1;animation:none}.rq-in{transition:none}}
 </style>
 </head><body>
@@ -590,9 +592,9 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
       <div class="lab mono-lab">_preguntas_raras</div>
       <h2 id="t-raras">Las mejores ideas empiezan con una <em>pregunta rara.</em></h2>
       <p>Antes de diseñar, nos preguntamos cómo lo resolvería alguien que no tiene nada que ver con tu negocio. Ahí aparecen las ideas que nadie más tiene. Toca una nota.</p>
-      <span class="rr-hand" aria-hidden="true">pruébalo con tu negocio →</span>
+      <span class="rr-hand" aria-hidden="true">pruébalo con tu negocio</span>
     </div>
-    <ul class="rr-notes"><li class="rq" style="--r:-2.5deg;--d:0.00s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>un museo?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Cada producto tendría su sala, su ficha y su recorrido. Nadie sale de un museo sin contar lo que vio.</span></button></li><li class="rq" style="--r:1.8deg;--d:0.08s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>una panadería?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Olería a algo. Te saludaría por tu nombre y tendría lo de siempre listo antes de que lo pidas.</span></button></li><li class="rq" style="--r:-1.2deg;--d:0.16s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>un niño de 7 años?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Preguntaría «¿por qué?» cinco veces seguidas, hasta llegar al problema real.</span></button></li><li class="rq" style="--r:2.6deg;--d:0.24s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>un hotel de lujo?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Se adelantaría a lo que necesitas. Nada de formularios eternos: alguien ya te está esperando.</span></button></li><li class="rq" style="--r:-2deg;--d:0.32s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>tu abuela?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Te lo explicaría sin palabras raras y no te dejaría ir sin probar algo.</span></button></li><li class="rq" style="--r:1.2deg;--d:0.40s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>una banda de rock?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Tendría un coro que la gente canta de memoria: una frase que nadie olvida.</span></button></li><li class="rq" style="--r:-1.6deg;--d:0.48s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>un equipo de fútbol?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Colores, camiseta y canto propio. Gente que se pone la marca con orgullo.</span></button></li><li class="rq" style="--r:2.2deg;--d:0.56s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small>¿Cómo lo resolvería</small><b>una biblioteca?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b">Encontrarías lo que buscas en tres pasos, aunque no sepas cómo se llama.</span></button></li></ul>
+    <ul class="rr-notes"><li class="rq" style="--d:0.00s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="01">_pregunta_rara</small><b>un museo?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Cada producto tendría su sala, su ficha y su recorrido. Nadie sale de un museo sin contar lo que vio.</span></span></button></li><li class="rq" style="--d:0.08s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="02">_pregunta_rara</small><b>una panadería?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Olería a algo. Te saludaría por tu nombre y tendría lo de siempre listo antes de que lo pidas.</span></span></button></li><li class="rq" style="--d:0.16s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="03">_pregunta_rara</small><b>un niño de 7 años?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Preguntaría «¿por qué?» cinco veces seguidas, hasta llegar al problema real.</span></span></button></li><li class="rq" style="--d:0.24s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="04">_pregunta_rara</small><b>un hotel de lujo?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Se adelantaría a lo que necesitas. Nada de formularios eternos: alguien ya te está esperando.</span></span></button></li><li class="rq" style="--d:0.32s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="05">_pregunta_rara</small><b>tu abuela?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Te lo explicaría sin palabras raras y no te dejaría ir sin probar algo.</span></span></button></li><li class="rq" style="--d:0.40s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="06">_pregunta_rara</small><b>una banda de rock?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Tendría un coro que la gente canta de memoria: una frase que nadie olvida.</span></span></button></li><li class="rq" style="--d:0.48s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="07">_pregunta_rara</small><b>un equipo de fútbol?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Colores, camiseta y canto propio. Gente que se pone la marca con orgullo.</span></span></button></li><li class="rq" style="--d:0.56s"><button type="button" class="rq-in" aria-expanded="false"><span class="rq-f"><small data-n="08">_pregunta_rara</small><b>una biblioteca?</b><i aria-hidden="true">voltear ↻</i></span><span class="rq-b"><span>Encontrarías lo que buscas en tres pasos, aunque no sepas cómo se llama.</span></span></button></li></ul>
   </section>
   <div class="wrap home-index">
     <div class="lab mono-lab">_explora</div>
@@ -1127,8 +1129,8 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
       clearTimeout(timer);who.textContent=N[k];
       tabs.forEach(function(t){var on=t.dataset.p===k;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on);});
       if(reduce){dds.forEach(function(d,i){d.textContent=D[k][i];});return;}
-      dds.forEach(function(d){d.textContent='';});
-      var i=0,j=0;(function step(){if(i>=dds.length)return;var t=D[k][i];if(j<=t.length){dds[i].textContent=t.slice(0,j);j++;timer=setTimeout(step,22);}else{i++;j=0;timer=setTimeout(step,160);}})();
+      dds.forEach(function(d){d.textContent='';d.classList.remove('typing');});
+      var i=0,j=0;(function step(){if(i>=dds.length)return;var t=D[k][i];dds[i].classList.add('typing');if(j<=t.length){dds[i].textContent=t.slice(0,j);j++;timer=setTimeout(step,22);}else{dds[i].classList.remove('typing');i++;j=0;timer=setTimeout(step,160);}})();
     }
     tabs.forEach(function(t){t.addEventListener('click',function(){clearInterval(auto);write(t.dataset.p);});});
     var keys=Object.keys(D),ki=0;
