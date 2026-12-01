@@ -415,6 +415,51 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
   .dive .st::after{transform:none!important;animation:none!important}
   .dive .phases::before{transform:none;animation:none!important}
 }
+/* hero: ¿qué reto tenemos hoy? */
+.hx{position:relative;overflow:hidden;background:var(--inv-bg);color:var(--inv-ink);min-height:calc(100svh - 61px);display:flex;flex-direction:column}
+.hx .loom{position:absolute;inset:0;width:100%;height:100%;opacity:.45}
+.hx-in{position:relative;z-index:1;flex:1;width:100%;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding-block:clamp(36px,5vw,64px) clamp(56px,6vw,76px);pointer-events:none}
+.hx-in a{pointer-events:auto}
+.hx-tag{font-size:12px;letter-spacing:.08em;opacity:.75;animation:up .8s .1s both}
+.hx-tag b{font-weight:700;opacity:1}
+.hx-h{margin:clamp(18px,3vw,34px) 0 0;font-family:var(--sans);font-weight:700;font-size:clamp(56px,min(10.5vw,17vh),168px);line-height:.9;letter-spacing:-.055em}
+.hx-h .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hx-h .ln>span{display:inline-block;transform:translateY(105%);animation:lnUp 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hx-h .ln:nth-child(2)>span{animation-delay:.14s;padding-left:clamp(0px,9vw,150px)}
+.hx-h .ln:nth-child(3)>span{animation-delay:.28s}
+@keyframes lnUp{to{transform:none}}
+.hx-h em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.02em;position:relative;padding-right:.04em}
+.hx-h em::after{content:"";position:absolute;left:0;right:.06em;bottom:.06em;height:.07em;background:currentColor;transform:scaleX(0);transform-origin:left;animation:hxLine .8s 1.2s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes hxLine{to{transform:scaleX(1)}}
+.hx-u{font-style:normal;display:inline-block;animation:blink 1.1s 1.4s steps(1) infinite;margin-right:.02em}
+.hx-q{margin-top:clamp(22px,3.4vw,40px);display:flex;align-items:center;gap:12px;max-width:min(100%,760px);border:1.5px solid currentColor;border-radius:999px;padding:14px 22px;font-family:var(--mono);font-size:clamp(14px,1.6vw,18px);background:var(--inv-bg);animation:up .8s .7s both;min-height:1.5em}
+.hx-gt{font-weight:700}
+.hx-typed{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.hx-car{flex:none;width:.55em;height:1.15em;background:currentColor;animation:blink 1s steps(1) infinite;margin-left:-8px}
+.hx-foot{margin-top:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 48px;align-items:end;animation:up .9s .95s both}
+.hx-foot p{margin:0;max-width:46ch;font-size:clamp(17px,1.6vw,20px);line-height:1.45;opacity:.85}
+.hx-foot p em{font-family:var(--serif);font-size:1.1em}
+.hx-cta{display:flex;flex-wrap:wrap;gap:10px}
+.hx-b{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:1.5px solid currentColor;border-radius:999px;text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.03em;background:var(--inv-bg);transition:background .25s,color .25s,transform .25s}
+.hx-b.on,.hx-b:hover{background:var(--inv-ink);color:var(--inv-bg)}
+.hx-b.on:hover{transform:translateY(-2px)}
+.hx-b span{display:inline-block;transition:transform .25s}
+.hx-b:hover span{transform:translateX(4px)}
+.hx-b:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.hx-down{position:absolute;z-index:1;right:clamp(16px,4vw,48px);bottom:22px;font-size:11px;letter-spacing:.08em;text-decoration:none;opacity:.7}
+.hx-down span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.hx-about{padding-block:clamp(40px,6vw,72px) 0}
+.hx-about p{margin:0;max-width:62ch;font-size:clamp(18px,1.8vw,22px);line-height:1.5;color:var(--mute)}
+@media (max-width:760px){
+  .hx-foot{grid-template-columns:minmax(0,1fr)}
+  .hx-q{padding:12px 16px}
+  .hx-h .ln:nth-child(2)>span{padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .hx-h .ln>span{transform:none;animation:none}
+  .hx-h em::after{transform:none;animation:none}
+}
 </style>
 </head><body>
 
@@ -436,17 +481,21 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
 
 <main>
 <div class="view" data-view="inicio">
-  <div class="wrap hero">
-    <div class="wm hero-wm" role="img" aria-label="sin_espacio"><span class="s">sin</span><span class="u"></span><span class="e">espacio</span></div>
-    <span class="tag mono">Design · Studio — Bogotá · Barcelona · Madrid · Milán</span>
-    <h1>Páginas web poderosas que son la ventana a tu negocio y <em>reflejan lo que eres.</em></h1>
-    <div class="sub">
-      <p>Somos un estudio de diseño enfocado en la web, con alcance en branding, productos digitales y automatización. Unimos el oficio hecho a mano con la tecnología, sin espacio entre lo que eres y lo que tu cliente ve. Trabajamos con marcas en Latinoamérica y Europa, en español, inglés, francés e italiano, y en la moneda que prefieras.</p>
-      <a class="cta" href="#contacto">Hablemos de tu proyecto →</a>
+  <section class="hx inv" aria-labelledby="hx-t">
+    <canvas class="loom" data-threads="4" aria-hidden="true"></canvas>
+    <div class="hx-in wrap">
+      <span class="hx-tag mono"><b>sin_espacio</b> · design studio · Bogotá · Barcelona · Madrid · Milán</span>
+      <h1 id="hx-t" class="hx-h"><span class="ln"><span>¿Qué <em>reto</em></span></span><span class="ln"><span>tenemos</span></span><span class="ln"><span><i class="hx-u">_</i>hoy?</span></span></h1>
+      <div class="hx-q" aria-hidden="true"><span class="hx-gt">›</span><span class="hx-typed" id="hxTyped">Quiero una página web que venda mientras duermo</span><span class="hx-car"></span></div>
+      <div class="hx-foot">
+        <p>Páginas web poderosas que son la ventana a tu negocio y <em>reflejan lo que eres.</em> Diseño, marca y automatización para resolver el tuyo.</p>
+        <div class="hx-cta"><a class="hx-b on" href="#contacto">Cuéntanos tu reto <span>→</span></a><a class="hx-b" href="#casos">Ver casos</a></div>
+      </div>
     </div>
-  </div>
-  <div class="loom-band" aria-hidden="true"><canvas class="loom" data-threads="3"></canvas></div>
+    <a class="hx-down mono" href="#inicio" data-scroll aria-label="Ver más">_explora <span>↓</span></a>
+  </section>
   <div class="ticker" aria-hidden="true"><div class="track"><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i></div></div>
+  <div class="wrap hx-about"><p>Somos un estudio de diseño enfocado en la web, con alcance en branding, productos digitales y automatización. Unimos el oficio hecho a mano con la tecnología, sin espacio entre lo que eres y lo que tu cliente ve. Trabajamos con marcas en Latinoamérica y Europa, en español, inglés, francés e italiano, y en la moneda que prefieras.</p></div>
   <div class="wrap home-index">
     <div class="lab mono-lab">_explora</div>
     <nav class="index" aria-label="Páginas">
@@ -935,6 +984,19 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
     }
     setTimeout(tick,2200);
   }
+  /* ---- hero: retos que se escriben ---- */
+  var hx=document.getElementById('hxTyped');
+  if(hx&&!reduce){
+    var hi=1,hj=hx.textContent.length,hdel=true;
+    function htick(){
+      var t=retos[hi][0];
+      if(hdel){if(hj>0){hj--;hx.textContent=t.slice(0,hj);return setTimeout(htick,18);}hdel=false;hi=(hi+1)%retos.length;return setTimeout(htick,300);}
+      t=retos[hi][0];
+      if(hj<t.length){hj++;hx.textContent=t.slice(0,hj);return setTimeout(htick,34+Math.random()*50);}
+      hdel=true;return setTimeout(htick,2000);
+    }
+    setTimeout(htick,2600);
+  }
 })();
 </script>
 
@@ -952,6 +1014,7 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
     window.dispatchEvent(new Event('resize'));
     replay();
   }
+  document.querySelectorAll("[data-scroll]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var t=document.querySelector(".hx-about");if(t)t.scrollIntoView({behavior:reduce?"auto":"smooth"});});});
   /* ---- maquetas que se repiten ---- */
   function replay(){
     ['chat','.lead-mock'].forEach(function(sel){
