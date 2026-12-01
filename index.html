@@ -1,12 +1,12 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>sin_espacio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Sin Espacio Design Studio. Páginas web poderosas, branding y automatización desde Colombia para el mundo. Tu web es la ventana a tu negocio.">
+<meta name="description" content="Sin Espacio Design Studio. Hacemos lo tedioso para que los tuyos se dediquen a lo creativo. Páginas web poderosas, branding y automatización del trabajo repetitivo.">
 <link rel="canonical" href="https://sinespacio.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sinespacio.com/">
 <meta property="og:title" content="sin_espacio · Design Studio">
-<meta property="og:description" content="Páginas web poderosas que son la ventana a tu negocio y reflejan lo que eres. Branding, automatización y charlas.">
+<meta property="og:description" content="Hacemos lo tedioso para que los tuyos se dediquen a lo creativo. Páginas web poderosas, branding, automatización y charlas.">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -503,6 +503,35 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
 .bb-track img:hover{transform:translateY(-4px) scale(1.04)}
 @keyframes bbMarq{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.bb-track,.bw-view.still img{animation:none}.bb-strip{overflow-x:auto}.bbook{transform:none}}
+/* lo tedioso vs lo valioso */
+.hx-slo{display:block;font-weight:700;letter-spacing:-.025em;font-size:clamp(22px,2.4vw,30px);line-height:1.15;margin-bottom:12px;opacity:1}
+.hx-slo em{font-family:var(--serif);font-weight:400;font-size:1.12em}
+.ft-slo{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(18px,2vw,24px);letter-spacing:0;text-transform:none;margin-bottom:6px;color:inherit}
+.tdv{padding-block:clamp(56px,8vw,104px) 0}
+.tdv-head{max-width:820px}
+.tdv-head h2{margin:6px 0 0;font-size:clamp(32px,4.6vw,58px);font-weight:700;letter-spacing:-.04em;line-height:1.02}
+.tdv-head h2 em{font-family:var(--serif);font-weight:400}
+.tdv-head p{margin:16px 0 0;color:var(--mute);max-width:60ch;font-size:clamp(16px,1.5vw,19px);line-height:1.5}
+.tdv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:36px;border:1px solid var(--ink)}
+.tdv-col{padding:clamp(20px,3vw,36px);min-width:0}
+.tdv-ia{background-color:var(--bg);background-image:radial-gradient(var(--line) 1px,transparent 1.2px);background-size:16px 16px;border-right:1px solid var(--ink)}
+.tdv-hu{background:var(--inv-bg);color:var(--inv-ink)}
+.tdv-k{font-size:12px;letter-spacing:.06em;display:flex;gap:10px;align-items:baseline;margin-bottom:22px;text-transform:uppercase}
+.tdv-k span{font-weight:700}
+.tdv-k b{font-weight:400;opacity:.6}
+.tdv ul{list-style:none;margin:0;padding:0}
+.tdv-ia li{font-size:clamp(16px,1.6vw,20px);padding:8px 0;line-height:1.35}
+.tdv-ia li span{color:var(--ink);background:linear-gradient(var(--ink),var(--ink)) no-repeat 0 58%/0% 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .55s cubic-bezier(.6,.1,.2,1) calc(var(--i)*.22s),color .5s calc(var(--i)*.22s + .5s)}
+.tdv.go .tdv-ia li span{color:var(--mute);background-size:100% 2px}
+.tdv-hu ul{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.tdv-hu li{font-family:var(--serif);font-style:italic;font-size:clamp(28px,3.4vw,46px);line-height:1.1;opacity:0;transform:translateY(14px);transition:opacity .6s calc(var(--i)*.14s + 1.4s),transform .6s cubic-bezier(.2,.7,.2,1) calc(var(--i)*.14s + 1.4s)}
+.tdv-hu li:nth-child(odd){font-family:var(--sans);font-style:normal;font-weight:700;letter-spacing:-.035em;font-size:clamp(24px,2.9vw,40px)}
+.tdv.go .tdv-hu li{opacity:1;transform:none}
+.tdv-note{margin:26px 0 0;font-size:12px;letter-spacing:.06em;opacity:.7}
+.tdv-foot{margin:18px 0 0;max-width:70ch;color:var(--mute)}
+.tdv-foot em{font-family:var(--serif);font-size:1.1em;color:var(--ink)}
+@media (max-width:760px){.tdv-grid{grid-template-columns:minmax(0,1fr)}.tdv-ia{border-right:0;border-bottom:1px solid var(--ink)}}
+@media (prefers-reduced-motion:reduce){.tdv-ia li span,.tdv-hu li{transition:none}}
 /* preguntas raras y ficha: identidad sin_espacio (blanco y negro, Instrument Serif + Space Grotesk + Space Mono) */
 .raras{padding-block:clamp(56px,8vw,104px) 0}
 .rr-head{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:780px}
@@ -579,14 +608,50 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
       <h1 id="hx-t" class="hx-h"><span class="ln"><span>¿Qué <em>reto</em></span></span><span class="ln"><span>tenemos</span></span><span class="ln"><span><i class="hx-u">_</i>hoy?</span></span></h1>
       <div class="hx-q" aria-hidden="true"><span class="hx-gt">›</span><span class="hx-typed" id="hxTyped">Quiero una página web que venda mientras duermo</span><span class="hx-car"></span></div>
       <div class="hx-foot">
-        <p>Páginas web poderosas que son la ventana a tu negocio y <em>reflejan lo que eres.</em> Diseño, marca y automatización para resolver el tuyo.</p>
+        <p><b class="hx-slo">Hacemos lo tedioso para que los tuyos se dediquen a <em>lo creativo.</em></b>Páginas web poderosas que son la ventana a tu negocio y reflejan lo que eres, y automatizaciones que le quitan a tu equipo el trabajo aburrido.</p>
         <div class="hx-cta"><a class="hx-b on" href="#contacto">Cuéntanos tu reto <span>→</span></a><a class="hx-b" href="#casos">Ver casos</a></div>
       </div>
     </div>
     <a class="hx-down mono" href="#inicio" data-scroll aria-label="Ver más">_explora <span>↓</span></a>
   </section>
-  <div class="ticker" aria-hidden="true"><div class="track"><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i></div></div>
-  <div class="wrap hx-about"><p>Somos un estudio de diseño enfocado en la web, con alcance en branding, productos digitales y automatización. Unimos el oficio hecho a mano con la tecnología, sin espacio entre lo que eres y lo que tu cliente ve. Trabajamos con marcas de cualquier parte del mundo, en español, inglés, francés e italiano.</p></div>
+  <div class="ticker" aria-hidden="true"><div class="track"><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i><span>lo tedioso, a la IA</span><i>_</i><span>lo valioso, a tu equipo</span><i>_</i><span>diseño web</span><i>_</i><span>branding</span><i>_</i><span>automatización</span><i>_</i><span>productos digitales</span><i>_</i><span>charlas y talleres</span><i>_</i><span>hecho a mano</span><i>_</i><span>lo tedioso, a la IA</span><i>_</i><span>lo valioso, a tu equipo</span><i>_</i></div></div>
+  <div class="wrap hx-about"><p>Somos un estudio de diseño enfocado en la web, con alcance en branding, productos digitales y automatización. Unimos el oficio hecho a mano con la tecnología, sin espacio entre lo que eres y lo que tu cliente ve. Y creemos en algo simple: ahorra tiempo en lo tedioso, dedícate a lo valioso. Trabajamos con marcas de cualquier parte del mundo, en español, inglés, francés e italiano.</p></div>
+  <section class="wrap tdv" aria-labelledby="t-tdv">
+    <div class="tdv-head">
+      <div class="lab mono-lab">_lo_tedioso_vs_lo_valioso</div>
+      <h2 id="t-tdv">Ahorra tiempo en lo tedioso, <em>dedícate a lo valioso.</em></h2>
+      <p>Tu equipo tiene un potencial que se pierde copiando datos y respondiendo lo mismo cuarenta veces al día. Ponemos a la IA a hacer lo repetitivo para que tus empleados, tu empresa y tu equipo se dediquen a lo que ninguna máquina puede reemplazar.</p>
+    </div>
+    <div class="tdv-grid">
+      <div class="tdv-col tdv-ia">
+        <div class="tdv-k mono"><span>01</span> lo tedioso <b>→ para la IA</b></div>
+        <ul>
+          <li><span>copiar datos de una hoja a otra</span></li>
+          <li><span>responder la misma pregunta por WhatsApp</span></li>
+          <li><span>armar cotizaciones a mano</span></li>
+          <li><span>buscar clientes uno por uno</span></li>
+          <li><span>hacer seguimiento a cada correo</span></li>
+          <li><span>agendar, recordar, reagendar</span></li>
+          <li><span>el reporte de todos los lunes</span></li>
+        </ul>
+      </div>
+      <div class="tdv-col tdv-hu">
+        <div class="tdv-k mono"><span>02</span> lo valioso <b>→ para tu gente</b></div>
+        <ul>
+          <li>creatividad</li>
+          <li>empatía</li>
+          <li>criterio</li>
+          <li>intuición</li>
+          <li>negociar</li>
+          <li>liderar</li>
+          <li>cuidar a un cliente</li>
+          <li>contar una buena historia</li>
+        </ul>
+        <p class="tdv-note mono">habilidades irremplazables por la IA_</p>
+      </div>
+    </div>
+    <p class="tdv-foot">Siempre con una persona de tu equipo que revisa y aprueba. La IA hace el trabajo aburrido; <em>las decisiones siguen siendo humanas.</em></p>
+  </section>
   <section class="wrap raras" aria-labelledby="t-raras">
     <div class="rr-head">
       <div class="lab mono-lab">_preguntas_sin_espacio</div>
@@ -654,7 +719,7 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
         </li>
         <li class="svc rv">
           <h3>Automatización</h3>
-          <p>Flujos que quitan trabajo repetitivo: cotizaciones, prospección, atención por WhatsApp y formularios conectados. Siempre con una persona de tu equipo que revisa y aprueba.</p>
+          <p>Ponemos a la IA a hacer lo tedioso: cotizaciones, prospección, atención por WhatsApp, seguimientos y formularios conectados. Así tu equipo recupera horas para lo que nadie más puede hacer: crear, vender, cuidar a tus clientes. Siempre con una persona que revisa y aprueba.</p>
           <div class="tools">n8n · WhatsApp Business API<br>Integraciones</div>
         </li>
         <li class="svc rv">
@@ -993,7 +1058,7 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
     <div class="loom-band inv" aria-hidden="true"><canvas class="loom" data-threads="2"></canvas></div>
     <div class="foot">
       <span class="wm"><span class="s">sin</span><span class="u" aria-hidden="true"></span><span class="e">espacio</span></span>
-      <small>DESIGN · STUDIO — Based in Colombia, working worldwide · 2026</small>
+      <small><b class="ft-slo">Hacemos lo tedioso para que los tuyos se dediquen a lo creativo.</b>DESIGN · STUDIO — Based in Colombia, working worldwide · 2026</small>
     </div>
   </div>
 </footer>
@@ -1145,5 +1210,11 @@ nav.main a[aria-current="page"]{color:var(--ink);text-decoration:underline;text-
   window.addEventListener('hashchange',show);
   show();
 })();
+</script>
+<script>
+(function(){var t=document.querySelector('.tdv');if(!t)return;
+t.querySelectorAll('ul').forEach(function(u){[].forEach.call(u.children,function(li,i){li.style.setProperty('--i',i);});});
+if(!('IntersectionObserver' in window)){t.classList.add('go');return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){t.classList.add('go');io.disconnect();}});},{threshold:.3});io.observe(t);})();
 </script>
 </body></html>
