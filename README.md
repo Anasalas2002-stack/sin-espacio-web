@@ -7,7 +7,8 @@ Web de Sin Espacio Design Studio. Sitio estático sin pasos de build: `index.htm
 - `privacidad.html`, `terminos.html` borradores legales (completar los campos `[RELLENAR]`).
 - `404.html` página de error propia (Cloudflare Pages la usa sola).
 - `robots.txt`, `sitemap.xml`, `llms.txt`, `og-image.jpg` (imagen al compartir), favicons y `site.webmanifest`.
-- `_headers` cabeceras de seguridad y caché para Cloudflare Pages.
+- `_headers` cabeceras de seguridad y caché.
+- `wrangler.jsonc` + `.assetsignore` configuración del Worker de Cloudflare (sirve la carpeta como sitio estático y usa `404.html`).
 
 ## Publicar en Cloudflare Pages
 1. Cloudflare › Workers & Pages › Create › Pages › Connect to Git › elegir este repositorio.
