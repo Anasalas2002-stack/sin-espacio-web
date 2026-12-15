@@ -1,0 +1,10 @@
+{
+  // Web estática servida con Workers Static Assets (Cloudflare).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sin-espacio-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
